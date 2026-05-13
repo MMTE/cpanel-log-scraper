@@ -1,0 +1,8 @@
+cpanel-snapshot-*/
+cpanel-snapshot-*.tar.gz
+peak-capture-*/
+peak-capture-*.tar.gz
+bbb-snapshot-*/
+bbb-snapshot-*.tar.gz
+*.swp
+.DS_Store
